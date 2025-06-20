@@ -1,1 +1,1 @@
-Welcome to the Publishes wiki!
+[Welcome to MyWiKi](https://bit.ly/mynotionpagers)
